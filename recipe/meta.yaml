@@ -3,7 +3,7 @@
 
 package:
   name: r-cowplot
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   fn: cowplot_{{ version }}.tar.gz
@@ -13,7 +13,7 @@ source:
   sha256: 431d582a4fb68f005f45e0d963c19daad826289374b429b05fe168ef6f231aa1
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
